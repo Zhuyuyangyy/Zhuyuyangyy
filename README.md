@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/cover.svg" width="100%" alt="Zhuyuyangyy | Research-minded. Thoughtfully built." />
+  <img src="./assets/cover.png" width="100%" alt="Zhuyuyangyy | Research-minded. Thoughtfully built." />
 </div>
 
 <p align="center">
